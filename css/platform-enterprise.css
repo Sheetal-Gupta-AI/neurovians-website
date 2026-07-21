@@ -1,0 +1,9 @@
+
+body{font-family:Arial,sans-serif;background:#07111d;color:#eef3ff;margin:0}
+.hero{padding:90px 8%;background:linear-gradient(180deg,#0b1830,#07111d)}
+.badge{display:inline-block;padding:8px 14px;border:1px solid #4b74c8;border-radius:999px;color:#8eb7ff}
+h1{font-size:52px;max-width:900px}
+p{color:#b9c5da;max-width:850px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:24px;padding:60px 8%}
+.card{background:#101b2d;border:1px solid #22395f;padding:28px;border-radius:18px}
+img{display:block;margin:30px auto}

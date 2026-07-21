@@ -1,0 +1,25 @@
+
+.hero h1,.hero-title,h1.display{
+font-size:clamp(42px,4.2vw,58px)!important;
+line-height:1.05!important;
+max-width:680px!important;
+}
+.hero p{max-width:560px!important;font-size:1.1rem!important}
+.hero{padding-top:90px!important;padding-bottom:80px!important}
+.products-grid,.platform-grid,.feature-grid,.cards-grid{
+display:grid!important;
+grid-template-columns:repeat(2,minmax(280px,1fr))!important;
+gap:28px!important;
+}
+.card,.product-card,.platform-card,.feature-card{
+position:relative!important;
+display:flex!important;
+flex-direction:column!important;
+min-height:220px!important;
+padding:28px!important;
+}
+.card .btn,.product-card .btn{margin-top:auto}
+@media(max-width:900px){
+.products-grid,.platform-grid,.feature-grid,.cards-grid{grid-template-columns:1fr!important}
+.hero h1,.hero-title{font-size:clamp(36px,8vw,46px)!important}
+}
