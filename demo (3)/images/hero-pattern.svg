@@ -1,8 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="800" height="600">
-<rect width="800" height="600" fill="#07111F"/>
-<circle cx="150" cy="150" r="3" fill="#4ea1ff"/>
-<circle cx="300" cy="220" r="3" fill="#4ea1ff"/>
-<circle cx="500" cy="120" r="3" fill="#4ea1ff"/>
-<line x1="150" y1="150" x2="300" y2="220" stroke="#2563eb"/>
-<line x1="300" y1="220" x2="500" y2="120" stroke="#2563eb"/>
-</svg>

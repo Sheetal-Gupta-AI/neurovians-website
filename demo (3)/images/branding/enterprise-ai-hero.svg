@@ -1,6 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="800">
-<rect width="1400" height="800" fill="#07111f"/>
-<circle cx="700" cy="400" r="120" fill="none" stroke="#6ea8ff" stroke-width="3"/>
-<text x="700" y="390" fill="white" text-anchor="middle" font-size="34">Enterprise AI</text>
-<text x="700" y="430" fill="#9ec5ff" text-anchor="middle" font-size="20">Modeling • Agentic Workflows • Governance</text>
-</svg>

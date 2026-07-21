@@ -1,1 +1,0 @@
-document.querySelectorAll('pre').forEach(p=>p.classList.add('code'));
