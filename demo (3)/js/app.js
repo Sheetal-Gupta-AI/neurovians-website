@@ -1,0 +1,1 @@
+document.querySelectorAll('.stats h2').forEach(e=>e.style.opacity='1');

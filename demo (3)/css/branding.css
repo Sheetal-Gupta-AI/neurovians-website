@@ -1,0 +1,37 @@
+
+/* Package 17 - Enterprise Branding Refresh */
+:root{
+ --nv-primary:#6ea8ff;
+ --nv-accent:#8b5cf6;
+ --nv-success:#22c55e;
+}
+.hero{
+ background:
+ radial-gradient(circle at 85% 15%, rgba(110,168,255,.18), transparent 22%),
+ radial-gradient(circle at 15% 85%, rgba(139,92,246,.12), transparent 22%);
+}
+.hero h1{
+ max-width:900px;
+}
+.section-badge{
+ display:inline-flex;
+ padding:8px 14px;
+ border:1px solid rgba(110,168,255,.25);
+ border-radius:999px;
+ color:var(--nv-primary);
+ background:rgba(110,168,255,.08);
+ font-size:.8rem;
+ letter-spacing:.08em;
+}
+.value-grid{
+ display:grid;
+ grid-template-columns:repeat(auto-fit,minmax(260px,1fr));
+ gap:22px;
+ margin-top:48px;
+}
+.value-card{
+ background:rgba(255,255,255,.03);
+ border:1px solid rgba(255,255,255,.08);
+ border-radius:20px;
+ padding:28px;
+}

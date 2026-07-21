@@ -1,0 +1,51 @@
+
+/* Neurovians Enterprise UI v2 Foundation */
+:root{
+ --bg:#08111d;
+ --surface:#0f1b2d;
+ --line:#213756;
+ --primary:#7aa8ff;
+ --text:#f5f8ff;
+ --muted:#aab7c8;
+}
+body{background:var(--bg);color:var(--text)}
+header,.topbar{
+ position:sticky;top:0;z-index:999;
+ backdrop-filter:blur(18px);
+ background:rgba(8,17,29,.88)!important;
+ border-bottom:1px solid rgba(255,255,255,.06);
+}
+.hero h1{
+ font-size:clamp(42px,4.8vw,62px)!important;
+ max-width:720px!important;
+ line-height:1.05!important;
+ letter-spacing:-.03em;
+}
+.hero p{max-width:620px!important;color:var(--muted)!important}
+.breadcrumb{
+ display:flex;
+ gap:10px;
+ align-items:center;
+ margin:18px 0 28px;
+ color:var(--muted);
+ font-size:.92rem;
+}
+.breadcrumb a{
+ color:var(--primary);
+ text-decoration:none;
+}
+.section{padding:84px 0}
+.card,.core-card,.solution-card,.industry-card,.resource-card{
+ background:var(--surface)!important;
+ border:1px solid var(--line)!important;
+ border-radius:18px!important;
+ padding:28px!important;
+ transition:.25s;
+}
+.card:hover,.core-card:hover{transform:translateY(-6px)}
+footer{
+ border-top:1px solid var(--line);
+ padding-top:48px;
+}
+.nav-toggle{display:none!important}
+@media(max-width:900px){.nav-toggle{display:block!important}}
